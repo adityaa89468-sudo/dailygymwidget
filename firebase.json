@@ -1,0 +1,17 @@
+{
+  "auth": {
+    "providers": {
+      "anonymous": true,
+      "googleSignIn": {
+        "oAuthBrandDisplayName": "GymPulse",
+        "supportEmail": "adityaa89468@gmail.com",
+        "authorizedRedirectUris": [
+          "https://gym-widget-app.firebaseapp.com/__/auth/handler",
+          "https://auth.expo.io/@adityayadav/gympulse",
+          "https://auth.expo.io/@adityayadav/ironpulse-gym",
+          "http://localhost:8081"
+        ]
+      }
+    }
+  }
+}

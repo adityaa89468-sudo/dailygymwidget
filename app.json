@@ -1,0 +1,82 @@
+{
+  "expo": {
+    "name": "GymPulse",
+    "slug": "gympulse",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "scheme": [
+      "gympulse",
+      "com.adityayadav.gymwidget.app"
+    ],
+    "userInterfaceStyle": "dark",
+    "backgroundColor": "#0A0B0E",
+    "splash": {
+      "image": "./assets/splash-icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#0A0B0E"
+    },
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "com.ironpulse.gym",
+      "entitlements": {
+        "com.apple.security.application-groups": [
+          "group.com.ironpulse.gym.widget"
+        ]
+      }
+    },
+    "android": {
+      "package": "com.adityayadav.gymwidget.app",
+      "googleServicesFile": "./google-services.json",
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#0A0B0E"
+      },
+      "permissions": [
+        "android.permission.POST_NOTIFICATIONS",
+        "android.permission.SCHEDULE_EXACT_ALARM"
+      ]
+    },
+    "plugins": [
+      "expo-router",
+      "expo-sqlite",
+      [
+        "expo-notifications",
+        {
+          "color": "#CCFF00"
+        }
+      ],
+      [
+        "react-native-android-widget",
+        {
+          "widgets": [
+            {
+              "name": "DailyGymWidget",
+              "label": "Today's Workout & Streak",
+              "minWidth": "250dp",
+              "minHeight": "110dp",
+              "targetCellWidth": 4,
+              "targetCellHeight": 2,
+              "resizeMode": "horizontal|vertical",
+              "updatePeriodMillis": 1800000,
+              "description": "Shows today's scheduled workout, top exercises, overall streak, and remaining cheat days."
+            }
+          ]
+        }
+      ],
+      "./plugins/withGymWidget",
+      "expo-asset",
+      [
+        "react-native-google-mobile-ads",
+        {
+          "androidAppId": "ca-app-pub-9364231981895017~8315283879",
+          "iosAppId": "ca-app-pub-9364231981895017~8315283879"
+        }
+      ],
+      "expo-font"
+    ],
+    "experiments": {
+      "typedRoutes": true
+    }
+  }
+}
